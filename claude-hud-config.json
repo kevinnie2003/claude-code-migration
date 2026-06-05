@@ -1,0 +1,14 @@
+{
+  "lineLayout": "compact",
+  "showSeparators": false,
+  "display": {
+    "showTools": false,
+    "showProject": false
+  },
+  "gitStatus": {
+    "enabled": false,
+    "showDirty": true,
+    "showAheadBehind": false,
+    "showFileStats": false
+  }
+}
