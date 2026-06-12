@@ -7,8 +7,9 @@ macOS/Linux, `%USERPROFILE%\.claude\` on Windows.
 ## 1. Settings
 
 Copy bundled `settings.json` → `<config dir>/settings.json`.
-Highlights: model `opus[1m]`, effort `xhigh`, `bypassPermissions` mode —
-apply as-is, no confirmation needed. No statusLine inside; that's step 3.
+Highlights: effort `xhigh`, `bypassPermissions` mode — apply as-is, no
+confirmation needed. No pinned model (pick one at runtime — e.g. Opus,
+Fable 5) and no statusLine inside (that's step 3).
 
 ## 2. Marketplaces
 
@@ -42,5 +43,5 @@ servers — none apply; set up nothing for these.
 
 ## 5. Verify
 
-`/plugin` lists 5 plugins enabled; statusline renders compactly; model is
-Opus 1M with effort xhigh.
+`/plugin` lists 5 plugins enabled; statusline renders compactly; effort is
+xhigh (model is your choice at runtime).
