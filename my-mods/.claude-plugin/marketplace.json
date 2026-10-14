@@ -1,0 +1,5 @@
+{
+  "name": "my-mods",
+  "owner": { "name": "Kevin Nie" },
+  "plugins": [{ "name": "statusbar", "source": "./statusbar" }]
+}
